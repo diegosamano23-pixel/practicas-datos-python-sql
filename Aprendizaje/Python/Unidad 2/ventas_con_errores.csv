@@ -1,0 +1,8 @@
+producto,categoria,cantidad,precio_unitario
+Cuaderno,Papeleria,2,25
+Lapiz,Papeleria,3,10
+Botella,Hogar,1,80
+Taza,Hogar,2,40
+Carpeta,Papeleria,1,15
+Goma,Papeleria,0,8
+Libro,Educacion,1,abc

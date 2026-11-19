@@ -1,0 +1,20 @@
+{
+  "origen": "api_pedidos",
+  "pedidos": [
+    {
+      "pedido_id": "P501",
+      "canal": " WEB ",
+      "detalles": [
+        {"producto_id": " A1 ", "cantidad": 2},
+        {"producto_id": "A1", "cantidad": 2}
+      ]
+    },
+    {
+      "pedido_id": "P502",
+      "canal": " web ",
+      "detalles": [
+        {"producto_id": "B2", "cantidad": 3}
+      ]
+    }
+  ]
+}

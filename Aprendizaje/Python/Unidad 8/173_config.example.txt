@@ -1,0 +1,2 @@
+PEDIDOS_ARCHIVO = "172_pedidos.txt"
+PEDIDOS_TOKEN = "token_de_prueba"

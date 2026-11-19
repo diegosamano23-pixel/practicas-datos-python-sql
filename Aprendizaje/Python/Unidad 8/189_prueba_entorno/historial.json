@@ -1,0 +1,20 @@
+[
+  {
+    "archivo": "pedidos.json",
+    "huella": "2a5984c6cc927b870171872c50cd5d8192e216857a0519bb70f5e98550145e48",
+    "ejecucion_id": "38e1967d-0b30-479a-bcc6-5c5f2ae97947",
+    "repetido": false
+  },
+  {
+    "archivo": "copia.json",
+    "huella": "747b4f1e6acd20e6e3994c56cae31b9f01c6f19fae4e22e136400d863ccc5200",
+    "ejecucion_id": "e8ebd4b0-5c2b-42c4-b547-2e31f006875b",
+    "repetido": false
+  },
+  {
+    "archivo": "pedidos.json",
+    "huella": "2a5984c6cc927b870171872c50cd5d8192e216857a0519bb70f5e98550145e48",
+    "ejecucion_id": "95ee3615-9118-4c75-ab8e-6909a2ac89c1",
+    "repetido": true
+  }
+]

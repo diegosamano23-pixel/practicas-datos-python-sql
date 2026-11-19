@@ -1,0 +1,3 @@
+pedido_id,fecha,categoria,importe,categoria_limpia,periodo,motivo_exclusion
+111,2026-08-01,LIMPIEZA,500,LIMPIEZA,2026-08,Venta no perteneciente al mes de julio
+105,2026-07-05,TECNOLOGIA,330,TECNOLOGIA,2026-07,Existe evidencia de venta por un importe de $300

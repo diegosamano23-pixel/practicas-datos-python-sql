@@ -1,0 +1,37 @@
+[
+  {
+    "origen": "api_pedidos",
+    "pedido_id": "P101",
+    "canal": "web",
+    "producto_id": "A1",
+    "cantidad": 2
+  },
+  {
+    "origen": "api_pedidos",
+    "pedido_id": "P101",
+    "canal": "web",
+    "producto_id": "B2",
+    "cantidad": 1
+  },
+  {
+    "origen": "api_pedidos",
+    "pedido_id": "P102",
+    "canal": "sin_canal",
+    "producto_id": "C3",
+    "cantidad": 4
+  },
+  {
+    "origen": "archivo_sucursal",
+    "pedido_id": "P201",
+    "canal": "tienda",
+    "producto_id": "C4",
+    "cantidad": 3
+  },
+  {
+    "origen": "archivo_sucursal",
+    "pedido_id": "P202",
+    "canal": "web",
+    "producto_id": "A1",
+    "cantidad": 1
+  }
+]

@@ -1,0 +1,28 @@
+fila_origen,venta_id,fecha,producto_id,cantidad,precio_unitario,importe,fecha_validada,cantidad_validada,precio_unitario_validado,venta_id_validada,producto_id_validado,importe_validado,motivo_exclusion
+4,1119,2026-05-14,101,3,12.50,99.99,2026-05-14,3.0,12.5,1119.0,101.0,99.99,Importe original incoherente. Problema de calidad
+14,1121,,102,1,35.90,35.90,,1.0,35.9,1121.0,102.0,35.9,Fecha nula. Problema de calidad.
+21,1201,2025-12-31,101,2,12.50,25.00,2025-12-31,2.0,12.5,1201.0,101.0,25.0,Fecha fuera de rango. Problema de alcance.
+28,1113,2026-05-01,201,3,0.00,0.00,2026-05-01,3.0,0.0,1113.0,201.0,0.0,Precio inválido. Problema de calidad.
+31,1118,2026-04-15,,2,12.50,25.00,2026-04-15,2.0,12.5,1118.0,,25.0,No inventar producto. Problema de calidad
+41,1122,2026-03-18,101,2,12.345,24.69,2026-03-18,2.0,12.345,1122.0,101.0,24.69,Precio con más de 2 decimales. Problema de calidad
+42,1116,sin fecha,101,1,12.50,12.50,,1.0,12.5,1116.0,101.0,12.5,Fecha nula. Problema de calidad.
+43,1123,2026-02-16,101.5,2,12.50,25.00,2026-02-16,2.0,12.5,1123.0,101.5,25.0,No inventar producto. Problema de calidad
+47,1109,2026-01-15,101,0,12.50,0.00,2026-01-15,0.0,12.5,1109.0,101.0,0.0,Cantidad inválida. Problema de calidad.
+54,1114,2026-06-11,302,1,pendiente,185.50,2026-06-11,1.0,,1114.0,302.0,185.5,Precio inválido. Problema de calidad.
+71,0,2026-06-09,105,1,22.75,22.75,2026-06-09,1.0,22.75,0.0,105.0,22.75,Identificador de venta inválido. Problema de calidad
+84,1110,2026-02-05,103,-2,7.00,-14.00,2026-02-05,-2.0,7.0,1110.0,103.0,-14.0,Cantidad inválida. Problema de calidad.
+93,1120,2026-06-15,104,2,18.50,error,2026-06-15,2.0,18.5,1120.0,104.0,,Importe original inválido. Problema de calidad
+96,,2026-04-18,104,2,18.50,37.00,2026-04-18,2.0,18.5,,104.0,37.0,Identificador de venta nulo. Problema de calidad.
+104,1111,2026-03-17,104,1.5,18.50,27.75,2026-03-17,1.5,18.5,1111.0,104.0,27.75,Cantidad inválida. Problema de calidad.
+115,1117,2026-03-21,999,2,20.00,40.00,2026-03-21,2.0,20.0,1117.0,999.0,40.0,No inventar producto. Problema de calidad
+118,1115,2026-02-30,102,2,35.90,71.80,,2.0,35.9,1115.0,102.0,71.8,Fecha nula. Problema de calidad.
+120,1202,2026-07-01,102,2,35.90,71.80,2026-07-01,2.0,35.9,1202.0,102.0,71.8,Fecha fuera de rango. Problema de alcance.
+122,1124,2026-05-16,201,,26.40,52.80,2026-05-16,,26.4,1124.0,201.0,52.8,Cantidad inválida. Problema de calidad.
+130,1112,2026-04-12,105,dos,22.75,45.50,2026-04-12,,22.75,1112.0,105.0,45.5,Cantidad inválida. Problema de calidad.
+60,1008,2026-01-12,102,5,35.90,179.50,2026-01-12,5.0,35.9,1008.0,102.0,179.5,"Producto duplicado, se conserva una copia. Problema de calidad."
+63,1008,2026-01-12,102,5,35.90,179.50,2026-01-12,5.0,35.9,1008.0,102.0,179.5,"Producto duplicado, se conserva una copia. Problema de calidad."
+106,1074,2026-05-02,301,11,135.00,1485.00,2026-05-02,11.0,135.0,1074.0,301.0,1485.0,"Producto duplicado, se conserva una copia. Problema de calidad."
+83,1300,2026-02-13,101,4,12.50,50.00,2026-02-13,4.0,12.5,1300.0,101.0,50.0,"Identificador de venta duplicado, campos distintos. Problema de calidad"
+90,1300,2026-02-13,103,4,7.00,28.00,2026-02-13,4.0,7.0,1300.0,103.0,28.0,"Identificador de venta duplicado, campos distintos. Problema de calidad"
+107,1030,2026-02-20,105,13,22.75,295.75,2026-02-20,13.0,22.75,1030.0,105.0,295.75,"Identificador de venta duplicado, campos distintos. Problema de calidad"
+121,1030,2026-02-20,105,12,22.75,273.00,2026-02-20,12.0,22.75,1030.0,105.0,273.0,"Identificador de venta duplicado, campos distintos. Problema de calidad"

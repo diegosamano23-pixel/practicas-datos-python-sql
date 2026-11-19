@@ -1,0 +1,3 @@
+pedido_id,canal,producto_id,cantidad
+P201,tienda,C4,3
+P202,web,A1,1

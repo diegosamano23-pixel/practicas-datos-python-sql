@@ -1,0 +1,8 @@
+captura_id,linea_id,pedido_id,fecha,producto_id,cantidad,precio_unitario,fecha_validada,cantidad_validada,precio_unitario_validado,motivo_exclusion
+12,211,509,2026-07-20,P01,0.0,10,2026-07-20,0.0,10.0,Cantidad inválida. Exclusión por problema de calidad
+13,212,510,2026-08-20,P02,1.5,30,2026-08-20,1.5,30.0,Cantidad inválida. Exclusión por problema de calidad
+14,213,511,2026-02-30,L01,1.0,20,,1.0,20.0,Fecha inválida. Exclusión por problema de calidad
+15,214,512,2026-07-25,X99,1.0,50,2026-07-25,1.0,50.0,No inventar nombre ni categoria. Exclusión por problema de calidad
+16,215,513,2026-08-25,P01,1.0,error,2026-08-25,1.0,,Precio inválido. Exclusión por problema de calidad
+17,216,514,2026-09-01,T01,1.0,100,2026-09-01,1.0,100.0,Fecha fuera del rango. Exclusión por alcance
+9,202,501,2026-07-03,P02,1.0,30,2026-07-03,1.0,30.0,Producto duplicado. Exclusión por problema de calidad

@@ -1,0 +1,1 @@
+{"origen": "api_pedidos", "pedidos": [{"pedido_id": "P101", "canal": "web", "detalles": [{"producto_id": "A1", "cantidad": 2}]}]}

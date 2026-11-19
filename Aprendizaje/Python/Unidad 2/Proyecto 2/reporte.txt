@@ -1,0 +1,7 @@
+Resumen de Categorías
+---------------------
+Papeleria: 95.0
+Hogar: 160.0
+Total general de ventas: 255.0
+Conteo de filas válidas: 5
+Conteo de filas inválidas: 2

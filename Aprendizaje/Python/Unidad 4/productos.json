@@ -1,0 +1,5 @@
+[
+  {"nombre": "Lápiz", "cantidad": 3, "precio": 4.5},
+  {"nombre": "Cuaderno", "cantidad": 2, "precio": 25},
+  {"nombre": "Goma", "cantidad": 1, "precio": 6.5}
+]

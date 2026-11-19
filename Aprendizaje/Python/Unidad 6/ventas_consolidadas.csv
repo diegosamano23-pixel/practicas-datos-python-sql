@@ -1,0 +1,6 @@
+pedido_id,fecha,importe,origen
+1,1996-07-15,100,ventas_lote_a.csv
+2,1996-07-31,150,ventas_lote_a.csv
+3,1996-08-01,200,ventas_lote_a.csv
+4,1997-07-10,90,ventas_lote_b.csv
+5,1997-07-20,210,ventas_lote_b.csv

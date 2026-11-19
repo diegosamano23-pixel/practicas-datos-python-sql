@@ -1,0 +1,23 @@
+[
+  {
+    "origen": "api_pedidos",
+    "pedido_id": "P101",
+    "canal": "web",
+    "producto_id": "A1",
+    "cantidad": 2
+  },
+  {
+    "origen": "api_pedidos",
+    "pedido_id": "P101",
+    "canal": "web",
+    "producto_id": "B2",
+    "cantidad": 1
+  },
+  {
+    "origen": "api_pedidos",
+    "pedido_id": "P102",
+    "canal": "sin_canal",
+    "producto_id": "C3",
+    "cantidad": 4
+  }
+]

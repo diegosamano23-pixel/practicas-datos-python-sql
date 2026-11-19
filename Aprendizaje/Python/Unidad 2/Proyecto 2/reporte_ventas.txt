@@ -1,0 +1,8 @@
+Resumen de Categorías
+---------------------
+Ropa: 620.0
+Comida: 335.0
+Papelería: 50.0
+Total general de ventas: 1005.0
+Conteo de filas válidas: 5
+Conteo de filas inválidas: 0

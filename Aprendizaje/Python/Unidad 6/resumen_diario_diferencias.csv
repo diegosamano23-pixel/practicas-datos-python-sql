@@ -1,0 +1,4 @@
+fecha,importe,cantidad_pedidos,importe_acumulado,diferencia_importe
+1996-07-15,150,2,150,
+1996-07-31,150,1,300,0.0
+1996-08-01,200,1,500,50.0

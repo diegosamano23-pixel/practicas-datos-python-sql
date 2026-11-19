@@ -1,0 +1,14 @@
+{
+  "huellas_procesadas": [
+    "2a068be22142bfd932364c22476133f7c7eed1d8dd8110d0e1da8b590fe35743"
+  ],
+  "filas": [
+    {
+      "origen": "api_pedidos",
+      "pedido_id": "P101",
+      "canal": "web",
+      "producto_id": "A1",
+      "cantidad": 2
+    }
+  ]
+}

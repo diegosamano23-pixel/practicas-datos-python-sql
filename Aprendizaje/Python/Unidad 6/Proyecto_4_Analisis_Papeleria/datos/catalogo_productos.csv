@@ -1,0 +1,11 @@
+producto_id,nombre_producto,categoria
+101,Pluma azul, PAPELERIA
+102,Cuaderno profesional,papeleria
+103,Borrador,PAPELERIA
+104,Carpeta tamaño carta,Papeleria
+105,Pegamento en barra,papeleria
+201,Jabón líquido,LIMPIEZA
+202,Toallas de papel, limpieza
+301,Memoria USB 32 GB,Tecnologia
+302,Mouse inalámbrico, TECNOLOGIA
+401,Bolsa de regalo,
