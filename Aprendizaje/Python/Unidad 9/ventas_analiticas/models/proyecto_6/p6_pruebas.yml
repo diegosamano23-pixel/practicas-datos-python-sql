@@ -1,0 +1,143 @@
+version: 2
+
+models:
+  - name: dim_producto_p6
+    description: "Dimensión de productos con historial de cambios (SCD Tipo 2) que registra
+                  atributos y precios vigentes por rango de fechas, identificando cuál
+                  versión se encuentra activa."
+    columns:
+      - name: producto_sk
+        description: "Clave sustituta única por versión de producto y fecha de inicio de vigencia."
+        data_tests:
+          - unique
+          - not_null
+      - name: producto_id
+        description: "Identificador de negocio del producto."
+      - name: nombre
+        description: "Nombre del producto."
+      - name: categoria
+        description: "Categoría a la que pertenece el producto."
+      - name: precio
+        description: "Precio unitario del producto vigente en el periodo indicado."
+      - name: valido_desde
+        description: "Fecha de inicio de vigencia de la versión del producto."
+      - name: valido_hasta
+        description: "Fecha de fin de vigencia de la versión (9999-12-31 si sigue vigente)"
+      - name: es_actual
+        description: "Indica si la fila corresponde a la versión vigente actual del producto"
+  - name: dim_canal_p6
+    description: "Catálogo dimensional de canales de ventas existentes, incluye registros sin canal como sin_canal"
+    columns:
+      - name: canal
+        description: "Nombre o identificador del canal de venta"
+        data_tests:
+          - unique
+          - not_null
+  - name: dim_fecha_p6
+    description: "Dimensión calendario que contiene el desglose diario de fechas para el análisis
+                  de temporal de las ventas (noviembre de 2026)"
+    columns:
+      - name: fecha
+        description: "Fecha calendario (clave natural de la dimensión)."
+        data_tests:
+          - unique
+          - not_null
+      - name: anio
+        description: "Año numérico correspondiente a la fecha."
+      - name: mes
+        description: "Número de mes del año (1 a 12)."
+      - name: dia
+        description: "Día numérico del mes (1 a 31)."
+      - name: dia_semana
+        description: "Día de la semana en formato ISO (1 = lunes a 7 = domingo)."
+  - name: fct_ventas_p6
+    description: "Tabla de hechos incremental a nivel de línea de pedido/producto que registra
+                  las ventas consolidadas desde distintos orígenes, enriquecidas con el
+                  precio y la versión de producto vigente en la fecha de la operación."
+    columns:
+      - name: origen
+        description: "Fuente o sistema de origen del registro de venta (por ejemplo, api_pedidos o archivo_sucursal)."
+      - name: pedido_id
+        description: "Identificador del pedido dentro de su origen."
+      - name: producto_id
+        description: "Identificador de negocio del producto vendido."
+      - name: producto_sk
+        description: "Clave sustituta de la versión vigente de dim_producto_p6 en la fecha de la venta."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_producto_p6')
+                field: producto_sk
+      - name: canal
+        description: "Canal por el que se realizó la venta (por ejemplo, web, tienda o sin_canal)."
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_canal_p6')
+                field: canal
+      - name: fecha
+        description: "Fecha en la que se registró la venta."
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_fecha_p6')
+                field: fecha
+      - name: cantidad
+        description: "Número de unidades vendidas en la línea del pedido."
+      - name: precio_unitario
+        description: "Precio unitario vigente del producto al momento de la venta."
+      - name: importe_bruto
+        description: "Importe bruto de la línea calculado como cantidad por precio_unitario."
+
+
+# 20:39:16  Found 16 models, 24 data tests, 2 seeds, 1 source, 478 macros
+# 20:39:16  
+# 20:39:16  Concurrency: 1 threads (target='dev')
+# 20:39:16  
+# 20:39:16  1 of 20 START sql table model dbt_diego_dev.dim_fecha_p6 ....................... [RUN]
+# 20:39:16  1 of 20 OK created sql table model dbt_diego_dev.dim_fecha_p6 .................. [SELECT 30 in 0.11s]
+# 20:39:16  2 of 20 START seed file dbt_diego_dev.p6_catalogo_productos .................... [RUN]
+# 20:39:16  2 of 20 OK loaded seed file dbt_diego_dev.p6_catalogo_productos ................ [INSERT 5 in 0.08s]
+# 20:39:16  3 of 20 START seed file dbt_diego_dev.p6_pedidos ............................... [RUN]
+# 20:39:16  3 of 20 OK loaded seed file dbt_diego_dev.p6_pedidos ........................... [INSERT 9 in 0.06s]
+# 20:39:16  4 of 20 START test not_null_dim_fecha_p6_fecha ................................. [RUN]
+# 20:39:16  4 of 20 PASS not_null_dim_fecha_p6_fecha ....................................... [PASS in 0.06s]
+# 20:39:16  5 of 20 START test unique_dim_fecha_p6_fecha ................................... [RUN]
+# 20:39:17  5 of 20 PASS unique_dim_fecha_p6_fecha ......................................... [PASS in 0.15s]
+# 20:39:17  6 of 20 START sql view model dbt_diego_dev.stg_p6_catalogo ..................... [RUN]
+# 20:39:17  6 of 20 OK created sql view model dbt_diego_dev.stg_p6_catalogo ................ [CREATE VIEW in 0.07s]
+# 20:39:17  7 of 20 START sql view model dbt_diego_dev.stg_p6_pedidos ...................... [RUN]
+# 20:39:17  7 of 20 OK created sql view model dbt_diego_dev.stg_p6_pedidos ................. [CREATE VIEW in 0.06s]
+# 20:39:17  8 of 20 START sql table model dbt_diego_dev.dim_producto_p6 .................... [RUN]
+# 20:39:17  8 of 20 OK created sql table model dbt_diego_dev.dim_producto_p6 ............... [SELECT 5 in 0.12s]
+# 20:39:17  9 of 20 START sql table model dbt_diego_dev.dim_canal_p6 ....................... [RUN]
+# 20:39:17  9 of 20 OK created sql table model dbt_diego_dev.dim_canal_p6 .................. [SELECT 3 in 0.07s]
+# 20:39:17  10 of 20 START test not_null_dim_producto_p6_producto_sk ....................... [RUN]
+# 20:39:17  10 of 20 PASS not_null_dim_producto_p6_producto_sk ............................. [PASS in 0.16s]
+# 20:39:17  11 of 20 START test p6_vigencias_sin_traslape .................................. [RUN]
+# 20:39:17  11 of 20 PASS p6_vigencias_sin_traslape ........................................ [PASS in 0.04s]
+# 20:39:17  12 of 20 START test unique_dim_producto_p6_producto_sk ......................... [RUN]
+# 20:39:17  12 of 20 PASS unique_dim_producto_p6_producto_sk ............................... [PASS in 0.04s]
+# 20:39:17  13 of 20 START test not_null_dim_canal_p6_canal ................................ [RUN]
+# 20:39:17  13 of 20 PASS not_null_dim_canal_p6_canal ...................................... [PASS in 0.04s]
+# 20:39:17  14 of 20 START test unique_dim_canal_p6_canal .................................. [RUN]
+# 20:39:17  14 of 20 PASS unique_dim_canal_p6_canal ........................................ [PASS in 0.04s]
+# 20:39:17  15 of 20 START sql incremental model dbt_diego_dev.fct_ventas_p6 ............... [RUN]
+# 20:39:18  15 of 20 OK created sql incremental model dbt_diego_dev.fct_ventas_p6 .......... [INSERT 0 4 in 0.22s]
+# 20:39:18  16 of 20 START test not_null_fct_ventas_p6_producto_sk ......................... [RUN]
+# 20:39:18  16 of 20 PASS not_null_fct_ventas_p6_producto_sk ............................... [PASS in 0.04s]
+# 20:39:18  17 of 20 START test p6_grano_unico ............................................. [RUN]
+# 20:39:18  17 of 20 PASS p6_grano_unico ................................................... [PASS in 0.05s]
+# 20:39:18  18 of 20 START test relationships_fct_ventas_p6_canal__canal__ref_dim_canal_p6_  [RUN]
+# 20:39:18  18 of 20 PASS relationships_fct_ventas_p6_canal__canal__ref_dim_canal_p6_ ...... [PASS in 0.05s]
+# 20:39:18  19 of 20 START test relationships_fct_ventas_p6_fecha__fecha__ref_dim_fecha_p6_  [RUN]
+# 20:39:18  19 of 20 PASS relationships_fct_ventas_p6_fecha__fecha__ref_dim_fecha_p6_ ...... [PASS in 0.05s]
+# 20:39:18  20 of 20 START test relationships_fct_ventas_p6_producto_sk__producto_sk__ref_dim_producto_p6_  [RUN]
+# 20:39:18  20 of 20 PASS relationships_fct_ventas_p6_producto_sk__producto_sk__ref_dim_producto_p6_  [PASS in 0.05s]
+# 20:39:18  
+# 20:39:18  Finished running 1 incremental model, 2 seeds, 3 table models, 12 data tests, 2 view models in 0 hours 0 minutes and 1.86 seconds (1.86s).
+# 20:39:18  
+# 20:39:18  Completed successfully
+# 20:39:18  
+# 20:39:18  Done. PASS=20 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=20

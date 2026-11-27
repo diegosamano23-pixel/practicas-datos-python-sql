@@ -1,0 +1,6 @@
+seeds:
+  - name: "p6_catalogo_productos"
+    config:
+      column_types:
+        precio: numeric(10,2)
+    

@@ -1,0 +1,10 @@
+origen,pedido_id,canal,producto_id,cantidad,fecha_lote
+api_pedidos,P101,web,A1,2,2026-11-11
+api_pedidos,P101,web,B2,1,2026-11-11
+api_pedidos,P102,sin_canal,C3,4,2026-11-11
+archivo_sucursal,P201,tienda,C4,3,2026-11-11
+archivo_sucursal,P202,web,A1,1,2026-11-11
+api_pedidos,P103,web,A1,2,2026-11-12
+api_pedidos,P103,web,C4,1,2026-11-12
+archivo_sucursal,P101,tienda,A1,1,2026-11-12
+archivo_sucursal,P203,tienda,B2,5,2026-11-12

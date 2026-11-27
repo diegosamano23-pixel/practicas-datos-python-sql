@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: dim_producto_219
+    description: "Dimensiones de los productos respecto a su categoría. Una fila por producto."
+    columns:
+      - name: producto_id
+        description: "Identificador del producto"
+        data_tests:
+          - unique
+          - not_null
+      - name: categoria
+        description: "Categoría de producto. Una categoría puede contener muchos productos."
+  - name: fct_ventas_219
+    description: "Hechos de ventas. Una fila por detalle de venta."
+    columns: 
+      - name: fila_id
+        description: "Identificador de la fila de la venta; clave del grano."
+        data_tests:
+          - unique
+          - not_null
+      - name: producto_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_producto_219')
+                field: producto_id
+      - name: importe
+        description: "Importe calculado a partir de la cantidad x precio_unitario."

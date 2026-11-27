@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: ventas_operativas
+    schema: raw_dbt_diego
+    tables:
+      - name: ventas_fuente_217
+        description: "Ventas generadas de una tienda, tal como los exporta el sistema de la tienda"

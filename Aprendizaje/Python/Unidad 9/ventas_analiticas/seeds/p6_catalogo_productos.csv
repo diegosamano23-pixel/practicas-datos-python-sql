@@ -1,0 +1,6 @@
+producto_id,nombre,categoria,precio,valido_desde
+A1,Cuaderno,Papelería,35.00,2026-11-01
+B2,Pluma,Escritura,12.00,2026-11-01
+C3,Mochila,Mochilas,250.00,2026-11-01
+C4,Calculadora,Electrónica,180.00,2026-11-01
+A1,Cuaderno,Papelería,40.00,2026-11-12
