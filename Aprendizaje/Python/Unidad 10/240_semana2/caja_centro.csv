@@ -1,0 +1,4 @@
+folio,fecha,sucursal,producto_id,cantidad,importe
+F-101,2026-12-07,centro,0101,1,40.00
+F-101,2026-12-07,centro,0310,1,180.00
+F-103,2026-12-08,centro,0204,4,48.00

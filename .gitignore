@@ -29,3 +29,6 @@ Thumbs.db
 *.xls
 *.zip
 *.log
+
+# Excepción: capturas que muestra el README del Proyecto 7
+!Aprendizaje/Python/Unidad 10/proyecto_7/capturas/*.png

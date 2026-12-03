@@ -1,0 +1,18 @@
+producto_id,producto,categoria,precio_lista,costo_unitario
+P01,Cuaderno profesional,Escolar,45,27
+P02,Paquete de lápices,Escolar,38,21
+P03,Mochila básica,Escolar,320,205
+P04,Juego de geometría,Escolar,55,30
+P05,Colores de 24 piezas,Escolar,110,64
+P06,Resma de papel carta,Oficina,115,88
+P07,Folders tamaño carta (25),Oficina,95,60
+P08,Engrapadora,Oficina,140,82
+P09,Plumas de gel (6),Oficina,72,40
+P10,Cartucho de tinta,Oficina,420,340
+P11,Lienzo 30x40,Arte,130,70
+P12,Acrílicos de 12 colores,Arte,185,98
+P13,Pinceles (set),Arte,90,45
+P14,Block de dibujo,Arte,75,38
+P15,Impresión a color (10 hojas),Servicios,40,14
+P16,Engargolado,Servicios,35,10
+P17,Copias (50 hojas),Servicios,30,9

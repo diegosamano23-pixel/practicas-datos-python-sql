@@ -14,8 +14,9 @@ Cada carpeta contiene los archivos de la unidad correspondiente: ejercicios, exp
 | `Aprendizaje/Python/Unidad 7` | Estadística, probabilidad y experimentación. |
 | `Aprendizaje/Python/Unidad 8` | Funciones, archivos, pruebas, API y construcción de un pipeline local. |
 | `Aprendizaje/Python/Unidad 9` | Modelado dimensional e ingeniería analítica con PostgreSQL y dbt. Incluye el Proyecto 6, un almacén de ventas con pruebas y conciliación; ver `Unidad 9/proyecto_6/README.md`. |
+| `Aprendizaje/Python/Unidad 10` | Business Intelligence: KPI, Excel, Power Query, modelado y DAX en Power BI Desktop. Incluye el Proyecto 7, un tablero de ventas y margen con cifras comprobadas en Python y SQL; ver `Unidad 10/proyecto_7/README.md`. |
 
-Las unidades 1–9 están incluidas como material de estudio. Cada ejercicio debe leerse junto con su archivo de instrucciones; las unidades pueden contener prácticas de distintos niveles de avance.
+Las unidades 1–10 están incluidas como material de estudio. Cada ejercicio debe leerse junto con su archivo de instrucciones; las unidades pueden contener prácticas de distintos niveles de avance.
 
 ## Entorno
 

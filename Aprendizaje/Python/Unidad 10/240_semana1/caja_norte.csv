@@ -1,0 +1,5 @@
+folio,fecha,sucursal,producto_id,cantidad,importe
+F-002,2026-12-01,norte,0310,1,180.00
+F-004,2026-12-02,norte,0412,1,250.00
+F-004,2026-12-02,norte,0204,2,24.00
+F-006,2026-12-03,norte,0101,1,40.00
